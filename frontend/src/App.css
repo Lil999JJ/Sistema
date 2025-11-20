@@ -12,18 +12,20 @@
 }
 
 .nav-container {
-  max-width: 1200px;
+  max-width: 1400px;
   margin: 0 auto;
   padding: 0 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 20px;
 }
 
 .nav-title {
   font-size: 24px;
   font-weight: 600;
   margin: 0;
+  white-space: nowrap;
 }
 
 .nav-menu {
@@ -32,6 +34,8 @@
   gap: 30px;
   margin: 0;
   padding: 0;
+  flex: 1;
+  justify-content: center;
 }
 
 .nav-menu a {
@@ -43,6 +47,40 @@
 
 .nav-menu a:hover {
   opacity: 0.8;
+}
+
+.nav-user {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-info {
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.user-rol {
+  opacity: 0.7;
+  font-size: 12px;
+}
+
+.btn-logout {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.btn-logout:hover {
+  background-color: #c0392b;
+  transform: translateY(-1px);
 }
 
 .main-content {
@@ -75,5 +113,11 @@
     gap: 15px;
     flex-wrap: wrap;
     justify-content: center;
+  }
+  
+  .nav-user {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
   }
 }
