@@ -1,0 +1,18 @@
+{
+  "name": "control-portadas-backend",
+  "version": "1.0.0",
+  "description": "Backend para sistema de control de portadas académicas",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "init-db": "node create_db.js"
+  },
+  "keywords": ["express", "sqlite", "api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "cors": "^2.8.5"
+  }
+}

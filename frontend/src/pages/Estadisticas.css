@@ -1,0 +1,450 @@
+.estadisticas-container {
+    padding: 20px;
+}
+
+.periodo-selector {
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.periodo-selector .form-group {
+    flex: 1;
+    max-width: 300px;
+}
+
+.periodo-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.btn-export {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-pdf {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-pdf:hover {
+    background-color: #c82333;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(220, 53, 69, 0.3);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-left: 5px solid;
+}
+
+.stat-total {
+    border-left-color: #3498db;
+}
+
+.stat-success {
+    border-left-color: #2ecc71;
+}
+
+.stat-warning {
+    border-left-color: #e74c3c;
+}
+
+.stat-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.stat-value {
+    font-size: 42px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.stat-percent {
+    font-size: 18px;
+    font-weight: 600;
+    color: #3498db;
+}
+
+.personas-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.persona-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.persona-info {
+    min-width: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.persona-nombre {
+    font-weight: 600;
+    color: #333;
+}
+
+.persona-cantidad {
+    color: #666;
+    font-size: 14px;
+}
+
+.persona-bar {
+    flex: 1;
+    height: 30px;
+    background-color: #f0f0f0;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.persona-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    transition: width 0.5s ease;
+}
+
+.persona-percent {
+    min-width: 60px;
+    text-align: right;
+    font-weight: 600;
+    color: #667eea;
+}
+
+.chart-container {
+    margin-top: 20px;
+}
+
+.chart-bar-container {
+    margin-bottom: 15px;
+}
+
+.chart-bar {
+    height: 50px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    color: white;
+    font-weight: 600;
+    transition: width 0.5s ease;
+    min-width: 150px;
+}
+
+.chart-bar-success {
+    background-color: #2ecc71;
+}
+
+.chart-bar-danger {
+    background-color: #e74c3c;
+}
+
+/* Estilos para estadísticas por carrera */
+.carreras-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.carrera-stat-item {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    background: #fafafa;
+    transition: box-shadow 0.3s;
+}
+
+.carrera-stat-item:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.carrera-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.carrera-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.carrera-nombre {
+    font-weight: 600;
+    font-size: 16px;
+    color: #333;
+}
+
+.badge-LICENCIATURA {
+    background-color: #e3f2fd;
+    color: #1976d2;
+}
+
+.badge-MAESTRÍA {
+    background-color: #f3e5f5;
+    color: #7b1fa2;
+}
+
+.badge-ESPECIALIDAD {
+    background-color: #fff3e0;
+    color: #f57c00;
+}
+
+.badge {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.carrera-totales {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.total-badge {
+    background-color: #3498db;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.porcentaje-badge {
+    background-color: #2ecc71;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.carrera-bar-container {
+    height: 35px;
+    background-color: #e9ecef;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.carrera-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    transition: width 0.5s ease;
+}
+
+.portadas-detalle {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #dee2e6;
+}
+
+.portada-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.portada-icon {
+    font-size: 18px;
+}
+
+.portada-texto {
+    color: #666;
+}
+
+.portada-porcentaje {
+    color: #999;
+    font-size: 12px;
+}
+
+.portada-si .portada-texto {
+    color: #2ecc71;
+    font-weight: 500;
+}
+
+.portada-no .portada-texto {
+    color: #e74c3c;
+    font-weight: 500;
+}
+
+/* Distribución de portadas por carrera */
+.portadas-por-carrera {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.portada-carrera-item {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 15px;
+    background: white;
+}
+
+.portada-carrera-nombre {
+    font-weight: 600;
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.portada-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.portada-bar-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.portada-label {
+    min-width: 100px;
+    font-size: 13px;
+    color: #666;
+    font-weight: 500;
+}
+
+.portada-bar-bg {
+    flex: 1;
+    height: 30px;
+    background-color: #f0f0f0;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.portada-bar-fill {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    transition: width 0.5s ease;
+}
+
+.portada-fill-success {
+    background-color: #2ecc71;
+}
+
+.portada-fill-danger {
+    background-color: #e74c3c;
+}
+
+.bar-text {
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .periodo-selector {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .periodo-selector .form-group {
+        max-width: 100%;
+    }
+
+    .periodo-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .periodo-actions button {
+        width: 100%;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .persona-item {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .persona-info {
+        min-width: auto;
+    }
+
+    .carrera-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .portadas-detalle {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .portada-bar-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .portada-label {
+        min-width: auto;
+    }
+
+    .export-buttons {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .btn-export {
+        width: 100%;
+        justify-content: center;
+    }
+}
